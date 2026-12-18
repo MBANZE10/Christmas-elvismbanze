@@ -1,0 +1,29 @@
+ELVIS MBANZE – CHRISTMAS & NEW YEAR 2027
+=========================================
+
+CONTENU DU DOSSIER
+- index.html : la page complète (design, stickers, messages, envoi WhatsApp, partage).
+- LISEZMOI.txt : ce fichier.
+
+OUVRIR LA PAGE SUR L'ORDINATEUR
+1. Décompressez le fichier ZIP (clic droit > Extraire tout).
+2. Double-cliquez sur index.html : la page s'ouvre dans votre navigateur.
+   Il faut une connexion internet (polices et WhatsApp).
+
+METTRE LA PAGE EN LIGNE AVEC UN LIEN AU NOM D'ELVIS
+1. Allez sur netlify.com et ouvrez Netlify Drop.
+2. Glissez le dossier "elvis-mbanze-site" (index.html doit être à la racine).
+3. Dans les réglages du site, cliquez sur "Change site name" et tapez : elvismbanze
+   (lettres minuscules, chiffres et tirets seulement ; si le nom est pris, essayez elvis-mbanze).
+4. Votre lien sera : https://elvismbanze.netlify.app
+5. Envoyez ce lien : le bouton de partage de la page utilise automatiquement la bonne adresse.
+
+MODIFIER LES INFORMATIONS
+Ouvrez index.html avec le Bloc-notes (clic droit > Ouvrir avec).
+- Numéro WhatsApp : cherchez NUM= (format 243814989446, sans + ni espaces).
+- Dates : cherchez 25/12/2026 et 01/01/2027.
+
+NOTE SUR LES DATES
+WhatsApp ne permet pas de programmer l'envoi d'un message depuis une page web.
+Le message arrive au moment où la personne appuie sur Envoyer, avec la mention
+de la date choisie (25/12/2026 ou 01/01/2027).
